@@ -1,0 +1,11 @@
+# Personal link lists (remove this line if you want your list synced via git)
+playlists.txt
+
+# Downloads and run artifacts, if you point OUTPUT_DIR inside the repo
+*.mp3
+*.part
+*.webp
+*.jpg
+logs/
+.downloaded.txt
+.complete/

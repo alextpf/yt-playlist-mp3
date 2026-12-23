@@ -1,0 +1,6 @@
+# One YouTube playlist or video link per line.
+# Blank lines and lines starting with # are ignored.
+# Copy this file to playlists.txt and put your own links in it.
+
+https://www.youtube.com/playlist?list=PLxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+https://www.youtube.com/watch?v=xxxxxxxxxxx
